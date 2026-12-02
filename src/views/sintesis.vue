@@ -2,17 +2,17 @@
 .curso-main-container.pb-3
   BannerInterno(icono="fas fa-sitemap" titulo="Síntesis")
   .container.tarjeta.tarjeta--blanca.p-4.p-md-5
-    p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris eu tincidunt erat. 
-    
+    p.mb-5 El diagrama presenta el contenido del componente formativo, detallando conceptos y temas más importantes. 
 
-    .row.justify-content-center
-      .col-lg-10.mb-5.bgs.p-4.brad
+    .row.mb-5
+      .col-lg-12.mb-5
         figure
-          img(src="@/assets/curso/sintesis.svg", alt="Descripción imagen")
+          img(src="@/assets/curso/sintesis.svg", alt="El diagrama presenta el contenido del componente formativo, detallando los temas y conceptos más importantes.")
+    .row.justify-content-center  
       .col-auto
         a.anexo.mb-5(:href="obtenerLink('/downloads/Sintesis.pdf')" target="_blank")
           .anexo__icono
-            img(src="@/assets/bullets/icono-pdf.svg")
+            img(src="@/assets/template/icono-pdf.svg")
           .anexo__texto
             p Anexo. Síntesis
 

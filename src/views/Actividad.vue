@@ -89,10 +89,10 @@ export default {
       ],
     },
     cuestionario: {
-      tema: 'Nombre del CF',
+      tema: 'Diseño de contenidos digitales',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> Evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
+        '<b> Objetivo:</b> verificar la comprensión de los contenidos digitales, el inbound marketing, la publicidad digital y el diseño de piezas para redes sociales.',
       barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!..',
       titulo_reprobado: 'VUELVA A INTENTARLO..',
@@ -100,404 +100,669 @@ export default {
         {
           id: 1,
           texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+            'Una empresa necesita explicar un proceso mediante textos y gráficos. ¿Qué contenido debe elaborar?',
           imagen: require('@/assets/actividad/imagen1.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: 'Un pódcast.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto:
-                'Seleccionar y editar capas que identifican márgenes, pistas y componentes.',
+              texto: 'Una infografía.',
               esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'Ajustar automáticamente las pistas de cada componente.',
+              texto: 'Un boletín de audio.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Modificar el tamaño de los componentes.',
+              texto: 'Una conferencia en directo.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del diseño de contenidos digitales.',
+          mensaje_incorrecto:
+            'Repase los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 2,
           texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen1.png'),
+            '¿Qué contenido facilita el envío periódico de información segmentada por correo electrónico?',
+          imagen: require('@/assets/actividad/imagen2.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: 'Un GIF animado.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: '<em>Auto</em>',
+              texto: 'Una cabecera.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Text</em>',
-              esCorrecta: true,
+              texto: 'Un artículo de prensa.',
+              esCorrecta: false,
             },
             {
               id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
+              texto: 'Un boletín electrónico.',
+              esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del diseño de contenidos digitales.',
+          mensaje_incorrecto:
+            'Repase los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: require('@/assets/actividad/imagen1.png'),
+          texto:
+            'Una marca publica regularmente información especializada para generar credibilidad. ¿Qué recurso resulta adecuado?',
+          imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Para borrar conexiones.',
-              esCorrecta: false,
+              texto: 'Un blog.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto:
-                'Para cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'Una portada de perfil.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Para agregar nuevas capas.',
+              texto: 'Un anuncio de búsqueda.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Para resaltar conexiones de pines.',
-              esCorrecta: true,
+              texto: 'Una historia temporal.',
+              esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del diseño de contenidos digitales.',
+          mensaje_incorrecto:
+            'Repase los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 4,
           texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
+            '¿Qué formato permite desarrollar un tema académico con mayor extensión que una entrada de blog?',
+          imagen: require('@/assets/actividad/imagen4.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Una historia.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Un GIF.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Un libro electrónico.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Una cabecera.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del diseño de contenidos digitales.',
+          mensaje_incorrecto:
+            'Repase los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 5,
+          texto:
+            'Una empresa quiere ofrecer información sonora que pueda reproducirse y pausarse en cualquier momento. ¿Qué formato debe elegir?',
+          imagen: require('@/assets/actividad/imagen5.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Una infografía.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Un pódcast.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Un artículo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Una portada.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del diseño de contenidos digitales.',
+          mensaje_incorrecto:
+            'Repase los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 6,
+          texto: '¿Qué caracteriza al inbound marketing?',
+          imagen: require('@/assets/actividad/imagen6.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Atraer clientes mediante contenidos que les aporten valor.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Buscar clientes solo mediante publicidad convencional.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Concentrar la estrategia en descuentos masivos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Priorizar la difusión sin considerar los intereses del público.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del diseño de contenidos digitales.',
+          mensaje_incorrecto:
+            'Repase los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 7,
+          texto:
+            'Una marca publica contenidos útiles para dirigir visitantes a su sitio web. ¿Qué etapa desarrolla?',
+          imagen: require('@/assets/actividad/imagen7.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Cerrar.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Convertir.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Enamorar.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Atraer.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del diseño de contenidos digitales.',
+          mensaje_incorrecto:
+            'Repase los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 8,
+          texto:
+            'Una empresa ofrece un libro electrónico a cambio del registro de datos del visitante. ¿Qué etapa aplica?',
+          imagen: require('@/assets/actividad/imagen8.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Seguir.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Cerrar.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Convertir.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Atraer.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del diseño de contenidos digitales.',
+          mensaje_incorrecto:
+            'Repase los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 9,
+          texto:
+            '¿Qué herramienta permite calificar el interés de un cliente potencial en finalizar una compra?',
+          imagen: require('@/assets/actividad/imagen9.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Lead scoring.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Cross selling.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Up selling.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Diseño de cabecera.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del diseño de contenidos digitales.',
+          mensaje_incorrecto:
+            'Repase los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 10,
+          texto:
+            'Una tienda facilita el pago, la entrega y la asesoría al comprador. ¿Qué etapa del inbound marketing fortalece?',
+          imagen: require('@/assets/actividad/imagen10.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Atraer.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Cerrar.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Convertir.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Seguir.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del diseño de contenidos digitales.',
+          mensaje_incorrecto:
+            'Repase los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 11,
+          texto:
+            'Después de una compra, una marca ofrece beneficios para conservar al cliente. ¿Qué etapa desarrolla?',
           imagen: require('@/assets/actividad/imagen1.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Text</em>',
+              texto: 'Convertir.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: '<em>Layer</em>',
+              texto: 'Atraer.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Board</em>',
-              esCorrecta: true,
-            },
-            {
-              id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto:
-                'Enrutar manualmente las pistas que no se ajustaron automáticamente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Resaltar las conexiones de los pines.',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'Crear una nueva capa en el diseño.',
+              texto: 'Cerrar.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto:
-                'Cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 6,
-          texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Borrar componentes.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Ajustar automáticamente las pistas en cada componente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Crear nuevas conexiones de pines.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Seleccionar y editar capas.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 7,
-          texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Colocar los componentes en un solo bloque.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Agrupar los componentes en bloques funcionales.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Alinear todos los terminales a la derecha.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Colocar los terminales lo más alejados posible.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 8,
-          texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 9,
-          texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
+              texto: 'Enamorar.',
               esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 10,
-          texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 11,
-          texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del diseño de contenidos digitales.',
+          mensaje_incorrecto:
+            'Repase los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 12,
           texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
+            '¿Qué medio digital se especializa en el alojamiento y la difusión de material audiovisual?',
+          imagen: require('@/assets/actividad/imagen2.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Snapchat.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'X.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'YouTube.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Messenger.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del diseño de contenidos digitales.',
+          mensaje_incorrecto:
+            'Repase los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 13,
+          texto:
+            'Una campaña en Facebook busca que los usuarios completen un formulario en el sitio web. ¿Qué objetivo corresponde?',
           imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
+              texto: 'Promocionar la página.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 13,
-          texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: require('@/assets/actividad/imagen4.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
+              texto: 'Aumentar conversiones.',
               esCorrecta: true,
             },
             {
-              id: 'b',
-              texto: 'Falso',
+              id: 'c',
+              texto: 'Aumentar reproducciones de video.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Promocionar un evento.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del diseño de contenidos digitales.',
+          mensaje_incorrecto:
+            'Repase los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
+            'Un negocio quiere dirigir anuncios a personas ubicadas cerca de su establecimiento. ¿Qué criterio debe utilizar?',
           imagen: require('@/assets/actividad/imagen4.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
+              texto: 'Lugar.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
+              texto: 'Educación.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Intereses.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Conexiones.',
+              esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del diseño de contenidos digitales.',
+          mensaje_incorrecto:
+            'Repase los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
-          imagen: require('@/assets/actividad/imagen4.png'),
+            'Una empresa paga por cada mil impresiones de su anuncio. ¿Qué modalidad de cobro utiliza?',
+          imagen: require('@/assets/actividad/imagen5.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Costo por clic (CPC).',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Presupuesto diario.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Costo por mil (CPM).',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Presupuesto total.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del diseño de contenidos digitales.',
+          mensaje_incorrecto:
+            'Repase los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 16,
+          texto:
+            '¿Qué red de Google permite difundir anuncios en portales asociados y sitios como YouTube?',
+          imagen: require('@/assets/actividad/imagen6.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Red de búsqueda.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Red de mensajería.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Red de correo directo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Red de display.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del diseño de contenidos digitales.',
+          mensaje_incorrecto:
+            'Repase los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 17,
+          texto:
+            'Una academia desea impedir que búsquedas con la palabra «gratis» activen sus anuncios. ¿Qué concordancia debe emplear?',
+          imagen: require('@/assets/actividad/imagen7.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Negativa.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Amplia.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'De frase.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Exacta.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del diseño de contenidos digitales.',
+          mensaje_incorrecto:
+            'Repase los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 18,
+          texto:
+            '¿Qué característica favorece la eficacia de una página de aterrizaje?',
+          imagen: require('@/assets/actividad/imagen8.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Acumular gráficos decorativos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Utilizar textos técnicos extensos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Presentar un título directo y un diseño sencillo.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Incluir mensajes ajenos al anuncio.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del diseño de contenidos digitales.',
+          mensaje_incorrecto:
+            'Repase los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 19,
+          texto:
+            'Una marca desea crear una pieza animada para Instagram mediante Illustrator. ¿Qué formato corresponde?',
+          imagen: require('@/assets/actividad/imagen9.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Imagen de perfil.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'GIF.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Cabecera.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Artículo.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del diseño de contenidos digitales.',
+          mensaje_incorrecto:
+            'Repase los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 20,
+          texto:
+            'Una empresa quiere personalizar la parte superior de su perfil en X. ¿Qué pieza debe diseñar?',
+          imagen: require('@/assets/actividad/imagen10.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Una historia.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Un anuncio de búsqueda.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Una imagen para correo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Una cabecera.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del diseño de contenidos digitales.',
+          mensaje_incorrecto:
+            'Repase los contenidos del componente para fortalecer su comprensión.',
         },
       ],
-      mensaje_final_aprobado: '¡Excelente! Ha superado la actividad.',
+      mensaje_final_aprobado:
+        'Ha alcanzado al menos el 70 % de respuestas correctas. Continúe aplicando sus conocimientos en el diseño de contenidos digitales.',
       mensaje_final_reprobado:
-        'Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
+        'Aún no ha alcanzado el 70 % de respuestas correctas. Repase los contenidos digitales, las estrategias y los medios publicitarios e intente nuevamente.',
     },
   }),
 }
