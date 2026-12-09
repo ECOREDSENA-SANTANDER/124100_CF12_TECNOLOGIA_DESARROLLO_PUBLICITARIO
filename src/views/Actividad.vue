@@ -94,8 +94,8 @@ export default {
       introduccion:
         '<b> Objetivo:</b> verificar la comprensión de los contenidos digitales, el inbound marketing, la publicidad digital y el diseño de piezas para redes sociales.',
       barajarPreguntas: true,
-      titulo_aprobado: '¡BUEN TRABAJO!..',
-      titulo_reprobado: 'VUELVA A INTENTARLO..',
+      titulo_aprobado: '¡BUEN TRABAJO!',
+      titulo_reprobado: 'VUELVA A INTENTARLO',
       preguntas: [
         {
           id: 1,

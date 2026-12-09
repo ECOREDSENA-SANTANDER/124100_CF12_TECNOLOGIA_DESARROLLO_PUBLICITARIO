@@ -10,7 +10,7 @@
     
     .row.align-items-center.justify-content-center.mb-0
       .col-lg-3.col-md-9.col-9
-        img.img-a.img-t.mb-4(src='@/assets/curso/tema2/img1.png', alt='Texto que describa la imagen')
+        img.img-a.img-t.mb-4(src='@/assets/curso/tema2/img1.png', alt='')
       .col-lg-9.col-md-12.col-12
         p.mb-4(data-aos="zoom-in-left") En los últimos años el mundo ha cambiado radicalmente en lo que tiene que ver con comunicación y estrategias de #[em marketing,] esto debido a la llegada inevitable de los nuevos medios de comunicación y plataformas #[em online] que derivan su funcionamiento de la conexión permanente. Hoy el mundo está conectado casi en su totalidad, para todo y para todos; sin embargo, el cambio en el #[em marketing] ya había sido advertido por el autor Philip Kotler en su libro #[em Marketing] 3.0, donde expone cómo en este momento las empresas se conectan de una manera diferente con sus clientes, a través de tres aspectos fundamentales: mente, corazón y espíritu, de una forma más integral como lo recalca el mismo autor.
         p.mb-0(data-aos="zoom-in-left") Para entender un poco mejor en qué consiste el #[em inbound,] es necesario hacer referencia al #[em outbound] -desarrollo de acciones por parte de la empresa, con el fin de buscar a los clientes a través de campañas publicitarias realizadas en los medios convencionales-. El mensaje a comunicar con el #[em inbound marketing] es básicamente la exaltación de atributos del producto, ventajas competitivas o beneficios que recibirá el cliente. Además, con los medios convencionales se puede llegar de forma masiva para captar miembros del mercado potencial.
@@ -42,7 +42,7 @@
           p(numero="4" titulo="Cerrar").p-1 Una vez el cliente esté seguro de su compra, es importante hacer un cierre con todas las condiciones para que se sienta lo más cómodo y satisfecho posible, es muy importante recalcar que una de las premisas del #[em marketing] es facilitarle la vida al mercado; por lo tanto, entre más fácil y confiable sea el proceso de compra mejor será para él y finalmente para la empresa. En este punto es importante garantizar la entrega, facilitar el proceso de pago y otorgar toda la asesoría necesaria para resolver las dudas del comprador o usuario.
           p(numero="5" titulo="Enamorar").p-1 Después de la compra del producto o adquisición del servicio, otro gran objetivo del proceso es conservar al cliente durante un tiempo considerable y obtener de él la mayor cantidad de compras posibles; para ello, la empresa puede hacer uso de estrategias de #[em cross selling, up selling], programas de fidelización y #[em marketing] relacional. 
       .col-lg-3.col-md-12.col-12
-        img.img-a.img-t.d-none.d-lg-block(src='@/assets/curso/tema2/img3.png', alt='Texto que describa la imagen')
+        img.img-a.img-t.d-none.d-lg-block(src='@/assets/curso/tema2/img3.png', alt='')
     
     h3.mb-5 ¿Por qué realizar un programa de #[em inbound marketing]?
 
@@ -50,21 +50,21 @@
     
     .row.justify-content-center.mb-3
       .col-lg-5.col-md-5.col-12.mb-3
-        img.img-a.img-t.mb-4.mov(src='@/assets/curso/tema2/img5.svg' alt='AvatarTop')
+        img.img-a.img-t.mb-4.mov(src='@/assets/curso/tema2/img5.svg' alt='')
         p.mb-0 #[b Atrae al mercado potencial] interesado en el producto o servicio, sin gastar energía en impactos que no llegan al #[em target] específico.
       .col-lg-1.col-md-1.col-1.icono
         .br-cus.mb-5.my-5
       .col-lg-5.col-md-5.col-12
-        img.img-a.img-t.mb-4.mov(src='@/assets/curso/tema2/img7.svg' alt='AvatarTop')
+        img.img-a.img-t.mb-4.mov(src='@/assets/curso/tema2/img7.svg' alt='')
         p.mb-0 #[b Permite un aumento] en el número de visitas al sitio #[em web] y en los #[em leads].
     .row.justify-content-center
       .col-lg-5.col-md-5.col-12.mb-3
-        img.img-a.img-t.mb-4.mov(src='@/assets/curso/tema2/img6.svg' alt='AvatarTop')
+        img.img-a.img-t.mb-4.mov(src='@/assets/curso/tema2/img6.svg' alt='')
         p.mb-0 #[b Incrementa el número de registros] en el sitio #[em web] y seguidores efectivos en las redes sociales, así como la base de datos para el desarrollo de estrategias.
       .col-lg-1.col-md-1.col-1.icono
         .br-cus.mb-5.my-5
       .col-lg-5.col-md-5.col-12.mb-3
-        img.img-a.img-t.mb-4.mov(src='@/assets/curso/tema2/img8.svg' alt='AvatarTop')
+        img.img-a.img-t.mb-4.mov(src='@/assets/curso/tema2/img8.svg' alt='')
         p.mb-0 #[b Es apto para empresas de todas las actividades económicas,] las que tienen estrategias dirigidas a otras empresas (B2B) implica un mayor número de registros en el sitio #[em web], mientras que las empresas que se enfocan en el consumidor final (B2C) permite un aumento en el volumen de ventas.
 
 </template>

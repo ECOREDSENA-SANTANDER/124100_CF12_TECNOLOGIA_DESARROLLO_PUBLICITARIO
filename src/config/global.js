@@ -229,7 +229,6 @@ export default {
     {
       referencia:
         'Ahlgren. M. (2020). 35 + Estadísticas y Datos de Facebook para 2020.',
-      link: 'https://www.websitehostingrating.com/es/facebook-statistics/',
     },
     {
       referencia:

@@ -9,7 +9,7 @@
     
     .row.justify-content-center.align-items-center
       .col-lg-1
-        img.img-a.img-t.d-none.d-lg-block(src='@/assets/curso/tema4/img01.svg', alt='Infografías', style="width:86px;")
+        img.img-a.img-t.d-none.d-lg-block(src='@/assets/curso/tema4/img01.svg', alt='', style="width:86px;")
       .col-lg-11.col-sm-12
         p.mb-0 El mundo de hoy tiene un aliado indiscutible y se llama “conectividad”. Un alto porcentaje de las personas, empresas y hogares, se encuentran conectados y derivan sus operaciones a las aplicaciones, maquinaria y programas que dependen de forma casi exclusiva a la conectividad. Es indispensable entender porque la publicidad de hoy debe basar sus operaciones en los medios digitales.
     
@@ -24,7 +24,7 @@
         .caja3.p-5
           .row.align-items-center.justify-content-center
             .col-lg-12.col-md-12.col-12
-              .tarjeta.tarjeta--azul.p-3.mt-5.mb-5
+              .tarjeta.bg-white.p-3.mt-5.mb-5
                 SlyderA(tipo="b").p-3
                   .row.justify-content-center.align-items-center
                     .col-lg-5
@@ -315,14 +315,14 @@
         p.mb-4 Facebook #[b permite llegar con una amplia gama de estrategias a una gran cantidad de usuarios que adicionalmente se pueden segmentar con diferentes criterios,] para el desarrollo de campañas y anuncios que permiten cumplir las metas establecidas en las estrategias de comunicación.
         p.mb-4 Además, es hoy en día una de las plataformas con mayor efectividad para el desarrollo de estrategias publicitarias, esto debido a la audiencia masiva y a un grupo de beneficios que se describen a continuación:
       .col-lg-3.col-md-9.col-9
-        img.img-a.img-t(src='@/assets/curso/tema4/ima12.png', alt='Texto que describa la imagen')
+        img.img-a.img-t(src='@/assets/curso/tema4/ima12.png', alt='')
     
     
     SlyderF(columnas="col-lg-6 col-xl-4 col-md-6").mb-5
       .tarjeta.color-secundari.p-4
         .row.justify-content-center.mb-3
           .col-8
-            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima13.svg' alt='AvatarTop')
+            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima13.svg' alt='')
         .row.justify-content-center.align-items-center
           .col-lg-8
             .cajam.mb-4
@@ -331,7 +331,7 @@
       .tarjeta.color-secundari.p-4
         .row.justify-content-center.mb-3
           .col-8
-            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima14.svg' alt='AvatarTop')
+            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima14.svg' alt='')
         .row.justify-content-center.align-items-center
           .col-lg-8
             .cajam.mb-4
@@ -340,7 +340,7 @@
       .tarjeta.color-secundari.p-4
         .row.justify-content-center.mb-3
           .col-8
-            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima15.svg' alt='AvatarTop')
+            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima15.svg' alt='')
         .row.justify-content-center.align-items-center
           .col-lg-8
             .cajam.mb-4
@@ -349,7 +349,7 @@
       .tarjeta.color-secundari.p-4
         .row.justify-content-center.mb-3
           .col-8
-            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima16.svg' alt='AvatarTop')
+            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima16.svg' alt='')
         .row.justify-content-center.align-items-center
           .col-lg-8
             .cajam.mb-4
@@ -358,7 +358,7 @@
       .tarjeta.color-secundari.p-4
         .row.justify-content-center.mb-3
           .col-8
-            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima17.svg' alt='AvatarTop')
+            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima17.svg' alt='')
         .row.justify-content-center.align-items-center
           .col-lg-8
             .cajam.mb-4
@@ -371,7 +371,7 @@
 
     .row.justify-content-center.align-items-center.mb-5
       .col-lg-4
-        img.mb-4.my-4.d-none.d-lg-block(src='@/assets/curso/tema4/ima18.svg',alt='tema3')
+        img.mb-4.my-4.d-none.d-lg-block(src='@/assets/curso/tema4/ima18.svg',alt='')
       .col-sm-12.col-lg-6
         p.mb-5 En Facebook se pueden desarrollar diferentes tipos de campañas o estrategias de comunicación que van desde una campaña en la que se estructura un plan completo, un grupo de anuncios o un único anuncio. Sin embargo, Facebook permite a sus usuarios el desarrollo de una gama de campañas pensadas para satisfacer diferentes necesidades:
         .tarjeta.tarjeta--verde.p-5
@@ -445,10 +445,10 @@
             .col-sm-12.col-lg-12
                 p.mb-0.mo Segmenta con base en el número de hijos y las edades de estos, puede caracterizar a futuros padres.
       .col-sm-12.col-lg-6
-        img.img-a.img-t.d-none.d-lg-block(src='@/assets/curso/tema4/ima19.png' alt='AvatarTop')
+        img.img-a.img-t.d-none.d-lg-block(src='@/assets/curso/tema4/ima19.png' alt='')
     .row.justify-content-center.align-items-center
       .col-sm-12.col-lg-6
-        img.img-a.img-t.d-none.d-lg-block(src='@/assets/curso/tema4/ima19.1.png' alt='AvatarTop')
+        img.img-a.img-t.d-none.d-lg-block(src='@/assets/curso/tema4/ima19.1.png' alt='')
       .col-sm-12.col-lg-6
         AcordionA.mb-5(tipo="a" clase-tarjeta="tarjeta tarjeta--azull")(data-aos="zoom-in-left")
           .row(titulo="Acontecimientos importantes")
@@ -483,14 +483,14 @@
             .bg11.p-4
               .row.justify-content-center.align-items-center  
                 .col-lg-3
-                  img.img-a.img-t.d-none.d-lg-block(src='@/assets/curso/tema4/ima20.svg' alt='AvatarTop')
+                  img.img-a.img-t.d-none.d-lg-block(src='@/assets/curso/tema4/ima20.svg' alt='')
                 .col-lg-9.col-sm-12
                   p.mb-0 #[b Periodo de circulación:] determina el tiempo que va a estar la campaña al aire.
           .col-lg-6.col-md-6.col-12.mb-4
             .bg11.p-4
               .row.justify-content-center.align-items-center  
                 .col-lg-3
-                  img.img-a.img-t.d-none.d-lg-block(src='@/assets/curso/tema4/ima21.svg' alt='AvatarTop')
+                  img.img-a.img-t.d-none.d-lg-block(src='@/assets/curso/tema4/ima21.svg' alt='')
                 .col-lg-9.col-sm-12
                   p.mb-0 #[b Presupuesto:] se puede determinar la inversión total o asignar un gasto máximo por día.
 
@@ -503,21 +503,21 @@
             .bg2.p-3
               .row.justify-content-center.align-items-center  
                 .col-lg-3
-                  img.d-none.d-lg-block(src='@/assets/curso/tema4/ima22.svg' alt='AvatarTop')
+                  img.d-none.d-lg-block(src='@/assets/curso/tema4/ima22.svg' alt='')
                 .col-lg-9.col-sm-12
                   p.mb-1.my-2 #[b Objetivo:] aplicando esta opción el sistema determina qué es lo ideal para el cobro: Costo Por Mil (CPM) o Costo Por Clic (CPC).
           .col-lg-4.col-sm-12.mb-3
             .bg2.p-3
               .row.justify-content-center.align-items-center  
                 .col-lg-3
-                  img.img-a.img-t.d-none.d-lg-block(src='@/assets/curso/tema4/ima23.svg' alt='AvatarTop')
+                  img.img-a.img-t.d-none.d-lg-block(src='@/assets/curso/tema4/ima23.svg' alt='')
                 .col-lg-9.col-sm-12
                   p.mb-3.my-3 #[b Clics:] CPC, es decir, que se paga por los clics que realicen los usuarios en el anuncio.
           .col-lg-4.col-sm-12.mb-3
             .bg2.p-3
               .row.justify-content-center.align-items-center  
                 .col-lg-3
-                  img.img-a.img-t.d-none.d-lg-block(src='@/assets/curso/tema4/ima24.svg' alt='AvatarTop')
+                  img.img-a.img-t.d-none.d-lg-block(src='@/assets/curso/tema4/ima24.svg' alt='')
                 .col-lg-9.col-sm-12
                   p.mb-3.my-3 #[b Impresiones:] CPM, es decir, se cuantifica en función de cada mil impactos.
 
@@ -592,7 +592,7 @@
     .row.justify-content-center
       .col-lg-5.col-12.my-3.mb-5
         .tarjeta-avatar
-          img(src='@/assets/curso/tema4/ima27.svg',alt='tema2')
+          img(src='@/assets/curso/tema4/ima27.svg',alt='')
           div.bg15.p-4.h-100.p-5
             .row.justify-content-center.my-5
               .col-lg-12
@@ -601,7 +601,7 @@
           
       .col-lg-5.col-sm-12.my-3.mb-5
         .tarjeta-avatar
-          img(src='@/assets/curso/tema4/ima28.svg',alt='tema2')
+          img(src='@/assets/curso/tema4/ima28.svg',alt='')
           div.bg15.p-4.h-100.p-5
             .row.justify-content-center.my-5
               .col-lg-12
@@ -617,56 +617,56 @@
       .tarjeta.color-secundari.p-4
         .row.justify-content-center.mb-3
           .col-8
-            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima30.svg' alt='AvatarTop')
+            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima30.svg' alt='')
         .row.justify-content-center.align-items-center
           .col-lg-8
         p.text-center #[b Geografía:] determina la zona geográfica donde se van a mostrar los anuncios publicitarios; se puede llegar estratégicamente a un país, departamento, ciudad o zona circundante, dependiendo obviamente de la capacidad de cobertura que tenga la empresa.
       .tarjeta.color-secundari.p-4
         .row.justify-content-center.mb-3
           .col-8
-            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima31.svg' alt='AvatarTop')
+            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima31.svg' alt='')
         .row.justify-content-center.align-items-center
           .col-lg-8
         p.text-center #[b Visibilidad:] esta característica de los anuncios de Google permite llegar únicamente a las personas que realizan búsquedas relacionadas con la empresa o producto que se está anunciando y discriminando palabras que no son del interés de la empresa; por ejemplo, si la empresa que anuncia es una escuela de artes, tal vez le interese llegar a quienes buscan “cursos de artes” pero tal vez no le interese llegar a quienes buscan “cursos de artes escénicas”. De ahí la importancia de hacer una correcta selección de las palabras claves.
       .tarjeta.color-secundari.p-4
         .row.justify-content-center.mb-3
           .col-8
-            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima32.svg' alt='AvatarTop')
+            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima32.svg' alt='')
         .row.justify-content-center.align-items-center
           .col-lg-8
         p.text-center #[b Presupuesto:] algo positivo ha dejado la publicidad digital, es la posibilidad de que casi cualquier empresa, independiente del presupuesto que maneje puede acceder a estrategia de publicidad en Google Adwords. Adicional, Google limitó la cantidad de anuncios que una empresa podía publicitar a 1, de esta forma se hizo equitativo el modo de promocionarse independiente del presupuesto que se tenga.
       .tarjeta.color-secundari.p-4
         .row.justify-content-center.mb-3
           .col-8
-            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima33.svg' alt='AvatarTop')
+            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima33.svg' alt='')
         .row.justify-content-center.align-items-center
           .col-lg-8
         p.text-center #[b Edición de anuncios:] una de las grandes ventajas que tiene esta plataforma y en general la publicidad digital, es la posibilidad de hacer correcciones a los anuncios, pausar las campañas y las palabras claves cuando se considere necesario.
       .tarjeta.color-secundari.p-4
         .row.justify-content-center.mb-3
           .col-8
-            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima34.svg' alt='AvatarTop')
+            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima34.svg' alt='')
         .row.justify-content-center.align-items-center
           .col-lg-8
         p.text-center #[b Pago por clic:] como ya se explicó en Facebook Ads, el Pago Por Clic también implementado por Google consiste en pagar únicamente cuando un usuario hace clic sobre el anuncio.
       .tarjeta.color-secundari.p-4
         .row.justify-content-center.mb-3
           .col-8
-            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima35.svg' alt='AvatarTop')
+            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima35.svg' alt='')
         .row.justify-content-center.align-items-center
           .col-lg-8
         p.text-center #[b Subasta:] esta es una metodología que consiste en que la empresa que está dispuesta a gastar un presupuesto mayor que el de las demás, es quien pone su anuncio en un espacio determinado, esta decisión debe tomarse con base en el CPC máximo que la empresa está dispuesta a pagar por poner un anuncio en la red. La puja se realiza en segundos y se toma la decisión de forma rápida.
       .tarjeta.color-secundari.p-4
         .row.justify-content-center.mb-3
           .col-8
-            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima36.svg' alt='AvatarTop')
+            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima36.svg' alt='')
         .row.justify-content-center.align-items-center
           .col-lg-8
         p.text-center #[b Programación:] cada campaña se puede programar en días y horas específicas, dependiendo del tipo de producto o servicio y del mercado objetivo al que se dirige la campaña.
       .tarjeta.color-secundari.p-4
         .row.justify-content-center.mb-3
           .col-8
-            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima37.svg' alt='AvatarTop')
+            img.img-a.img-t.mb-4(src='@/assets/curso/tema4/ima37.svg' alt='')
         .row.justify-content-center.align-items-center
           .col-lg-8
         p.text-center #[b Características demográficas:] de la misma forma que otras plataformas de publicidad digital, en Google es posible también segmentar el mercado por edad, sexo o ingreso familiar.
@@ -676,7 +676,7 @@
     
     .row.justify-content-center.align-items-center.mb-5 
       .col-lg-1
-        img.img-a.img-t.d-none.d-lg-block(src='@/assets/curso/tema4/ima38.svg', alt='Infografías', style="width:86px;")
+        img.img-a.img-t.d-none.d-lg-block(src='@/assets/curso/tema4/ima38.svg', alt='', style="width:86px;")
       .col-lg-11.col-sm-12
         p.mb-0 Es una versión automatizada de Google Adwords, esta se utiliza cuando no se cuenta con un sitio #[em web] y se requiere realizar el proceso de forma más sencilla, en esta plataforma solo se pueden realizar actividades básicas como crear un anuncio #[em online], establecer un presupuesto, elegir una categoría de empresa y seleccionar frases de búsqueda relacionadas con el negocio.
 
@@ -804,21 +804,21 @@
     
     .row.justify-content-center.mb-3
       .col-lg-5.col-md-5.col-12.mb-3
-        img.img-a.img-t.mb-4.mov(src='@/assets/curso/tema4/7.svg' alt='AvatarTop')
+        img.img-a.img-t.mb-4.mov(src='@/assets/curso/tema4/7.svg' alt='')
         p.mb-0 #[b Diseño simple:] un sitio #[em web] sobrio y sencillo es mejor, como dice la premisa del diseño “menos es más”.
       .col-lg-1.col-md-1.col-1.icono
         .br-cus.mb-5.my-5
       .col-lg-5.col-md-5.col-12
-        img.img-a.img-t.mb-4.mov(src='@/assets/curso/tema4/9.svg' alt='AvatarTop')
+        img.img-a.img-t.mb-4.mov(src='@/assets/curso/tema4/9.svg' alt='')
         p.mb-0 #[b Título visible:] además debe ser directo y persuasivo, este elemento es lo primero que va a leer el usuario una vez haga clic en el anuncio.
     .row.justify-content-center
       .col-lg-5.col-md-5.col-12.mb-3
-        img.img-a.img-t.mb-4.mov(src='@/assets/curso/tema4/8.svg' alt='AvatarTop')
+        img.img-a.img-t.mb-4.mov(src='@/assets/curso/tema4/8.svg' alt='')
         p.mb-0 #[b #[em Copy] claro y sencillo:] un #[em copy] debe ser de fácil lectura, la idea es usar términos sencillos para que el cliente entienda rápidamente lo que se le está ofreciendo.
       .col-lg-1.col-md-1.col-1.icono
         .br-cus.mb-5.my-5
       .col-lg-5.col-md-5.col-12.mb-3
-        img.img-a.img-t.mb-4.mov(src='@/assets/curso/tema4/10.svg' alt='AvatarTop')
+        img.img-a.img-t.mb-4.mov(src='@/assets/curso/tema4/10.svg' alt='')
         p.mb-0 #[b Imágenes y elementos visuales:] la visualización de una página por parte de un usuario es siempre un escaneo inicial antes de decidir leerla o profundizar en su contenido. Los gráficos son necesarios, pero estos no deben saturar la composición de la página, cada uno debe estar bien seleccionado y tener un objetivo claro de comunicación.
 
 
